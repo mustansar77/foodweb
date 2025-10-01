@@ -1,6 +1,7 @@
 import React from 'react'
 import MenuMange from '../components/MenuMange'
 import Link from 'next/link'
+import Image from 'next/image'
 
 const page = () => {
   return (
@@ -58,7 +59,7 @@ const page = () => {
               <div className="stat-figure text-secondary">
                 <div className="avatar online">
                   <div className="w-16 rounded-full">
-                    <img src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
+                    <Image alt='menu image ' src="https://img.daisyui.com/images/stock/photo-1534528741775-53994a69daeb.webp" />
                   </div>
                 </div>
               </div>

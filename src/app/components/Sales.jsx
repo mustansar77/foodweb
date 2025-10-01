@@ -166,7 +166,7 @@ const Sales = () => {
               <tbody>
                 {
                   tableData.map((order, index) => {
-                    return <tr>
+                    return <tr key={index}>
                       <th className='p-3'>{order.orderId}</th>
                       <td>{order.totalPrice}</td>
                       <td>{order.items}</td>
