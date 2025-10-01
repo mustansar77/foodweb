@@ -8,10 +8,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
-      },
+        backgroundColor: "#f87800",
+        primaryColor: "#141A28"
+      }
     },
   },
-  plugins: [],
+  plugins: [
+    require('daisyui'),
+  ],
+
 };
